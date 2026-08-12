@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__dc5b8b14-5203-42ab-9150-bc1facd3bb1c__get_metadata",
+      "Bash(npm create *)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell($paths = @\\(\"$env:ProgramFiles\\\\nodejs\\\\node.exe\",\"$env:LOCALAPPDATA\\\\Programs\\\\nodejs\\\\node.exe\",\"$env:APPDATA\\\\npm\\\\node.exe\",\"C:\\\\nvm4w\\\\nodejs\\\\node.exe\"\\); foreach \\($p in $paths\\) { if \\(Test-Path $p\\) { Write-Output \"FOUND: $p\" } else { Write-Output \"missing: $p\" } }; Get-Command node -ErrorAction SilentlyContinue; where.exe node 2>$null; where.exe npm 2>$null)",
+      "PowerShell(winget list --id OpenJS.NodeJS -e 2>$null)",
+      "PowerShell(winget install --id OpenJS.NodeJS.LTS -e --accept-package-agreements --accept-source-agreements)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); node --version; npm --version)",
+      "mcp__dc5b8b14-5203-42ab-9150-bc1facd3bb1c__get_variable_defs",
+      "mcp__dc5b8b14-5203-42ab-9150-bc1facd3bb1c__get_screenshot",
+      "Bash(curl -sL -o \"C:\\\\Users\\\\Tanmay\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Tanmay-Desktop-Perplexity\\\\f5886e2a-3946-4fb4-ab72-5ef8c5327d1b\\\\scratchpad\\\\options_icons.png\" \"https://www.figma.com/api/mcp/asset/b61c055e-c147-4e4e-bf6a-68f3c6c01f1e.png\")",
+      "mcp__dc5b8b14-5203-42ab-9150-bc1facd3bb1c__get_design_context",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -sL -o \"C:\\\\Users\\\\Tanmay\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Tanmay-Desktop-Perplexity\\\\f5886e2a-3946-4fb4-ab72-5ef8c5327d1b\\\\scratchpad\\\\pill.png\" \"https://www.figma.com/api/mcp/asset/682e16d8-f0bb-48c6-b561-ca7f3bf375fa.png\")",
+      "Bash(curl -sL -o orb-listening.png \"https://www.figma.com/api/mcp/asset/22027fd6-a12e-4cfc-bb9e-a4b26ce3ccf5.png\")",
+      "Bash(curl -sL -o orb-searching.png \"https://www.figma.com/api/mcp/asset/04d80377-9128-48c7-b237-75dd6f6d44fb.png\")",
+      "Bash(curl -sL -o weather-card.png \"https://www.figma.com/api/mcp/asset/7512661a-ba75-4f4b-8cd8-532b3829f220.png\")",
+      "Bash(node -e ' *)",
+      "Bash(xxd)",
+      "Bash(curl -sL -o \"C:\\\\Users\\\\Tanmay\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Tanmay-Desktop-Perplexity\\\\f5886e2a-3946-4fb4-ab72-5ef8c5327d1b\\\\scratchpad\\\\icon.png\" \"https://www.figma.com/api/mcp/asset/d2dae3d2-9e55-4098-8b76-ea040978e172.png\")",
+      "Bash(npx tsc *)",
+      "Bash(curl -sL -o \"C:\\\\Users\\\\Tanmay\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Tanmay-Desktop-Perplexity\\\\f5886e2a-3946-4fb4-ab72-5ef8c5327d1b\\\\scratchpad\\\\sourcefilter_full.png\" \"https://www.figma.com/api/mcp/asset/e8a49e52-8131-4877-aea5-8b1528af56be.png\")",
+      "Bash(./node_modules/.bin/tsc.cmd --noEmit -p tsconfig.app.json)",
+      "Bash(grep -iE \"^\\(link|plug|check|message-square|repeat|thumbs-down|thumbs-up|more-vertical|corner-down-right|chevron-left|arrow-left-to-line|loader-circle|arrow-up|square\\)\\\\.js$\")"
+    ]
+  }
+}
