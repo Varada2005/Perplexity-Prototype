@@ -77,7 +77,7 @@ export default function Composer({
           className="min-w-[120px] flex-1 bg-transparent text-[16px] font-normal text-text-primary placeholder:text-text-muted outline-none"
         />
       </div>
-      <div className="flex w-full items-center justify-between overflow-clip">
+      <div className="flex w-full items-center justify-between">
         <div className="flex shrink-0 items-center gap-[8px] overflow-clip">
           <button
             type="button"
@@ -126,7 +126,7 @@ export default function Composer({
             </button>
           </div>
         </div>
-        <div className="flex shrink-0 items-center gap-[18px] self-stretch overflow-clip">
+        <div className="flex shrink-0 items-center gap-[18px] self-stretch">
           <div className="flex shrink-0 items-center gap-[4px] overflow-clip">
             <span className="text-[14px] font-normal text-text-muted whitespace-nowrap">Model</span>
             <IconBox icon={ChevronDown} size={18} className="text-text-muted" />
