@@ -45,6 +45,7 @@ export default function Composer({
   attachModes = [],
   onRemoveAttachMode,
 }: ComposerProps) {
+  const [micHovered, setMicHovered] = useState(false);
   const [uncontrolledMode, setUncontrolledMode] = useState<Mode>('search');
   const mode = controlledMode ?? uncontrolledMode;
   const setMode = (next: Mode) => {
@@ -131,10 +132,16 @@ export default function Composer({
             <span className="text-[14px] font-normal text-text-muted whitespace-nowrap">Model</span>
             <IconBox icon={ChevronDown} size={18} className="text-text-muted" />
           </div>
-          <div className="group relative flex shrink-0 items-center justify-center">
-            <div className="pointer-events-none absolute bottom-full left-1/2 mb-[6px] -translate-x-1/2 whitespace-nowrap rounded-[3px] bg-canvas px-[6px] py-[3px] text-[12px] font-normal text-white opacity-0 transition-opacity duration-150 group-hover:opacity-100">
-              Dictation
-            </div>
+          <div
+            className="relative flex shrink-0 items-center justify-center"
+            onMouseEnter={() => setMicHovered(true)}
+            onMouseLeave={() => setMicHovered(false)}
+          >
+            {micHovered && (
+              <div className="pointer-events-none absolute bottom-full left-1/2 mb-[6px] -translate-x-1/2 whitespace-nowrap rounded-[3px] bg-canvas px-[6px] py-[3px] text-[12px] font-normal text-white">
+                Dictation
+              </div>
+            )}
             <button type="button" aria-label="Dictate" onClick={onMicClick} className="flex shrink-0 items-center justify-center rounded-pill hover:opacity-80">
               <IconBox icon={Mic} size={18} className="text-text-primary" />
             </button>

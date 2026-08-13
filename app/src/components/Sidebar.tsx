@@ -136,7 +136,9 @@ export default function Sidebar({ active = null, onNew, onNav }: SidebarProps) {
       {searchOpen && <UniversalSearch onClose={() => setSearchOpen(false)} />}
       <div className="flex w-full flex-1 flex-col items-start gap-[18px] p-[12px]">
         <div className="flex w-full items-center justify-between">
-          <Logo size={20} className="text-text-primary" />
+          <button type="button" onClick={onNew} aria-label="Go to homepage" className="flex items-center justify-center hover:opacity-80">
+            <Logo size={20} className="text-text-primary" />
+          </button>
           <div className="flex items-center gap-[12px]">
             <button
               type="button"
